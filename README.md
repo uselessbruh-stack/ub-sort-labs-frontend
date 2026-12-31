@@ -4,6 +4,8 @@ UB Sort Labs is an interactive, premium web dashboard that provides real-time be
 
 Built using React, Vite, and custom CSS, the dashboard visualizes raw time performance, comparison counts, and swap metrics, translating raw benchmark data from the backend into interactive, readable statistics.
 
+![UB Sort Labs dashboard preview](./preview.png)
+
 ---
 
 ## 🖥️ Dashboard Layout & Features
